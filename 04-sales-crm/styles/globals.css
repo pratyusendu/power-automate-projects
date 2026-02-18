@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --bg: #fafaf8;
+  --surface: #ffffff;
+  --border: #e5e5e0;
+  --accent: #1a1a2e;
+  --gold: #c9a84c;
+  --text: #1a1a1a;
+  --muted: #6b7280;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: 'Playfair Display', Georgia, serif; }
+.sans { font-family: 'Outfit', system-ui, sans-serif; }
+.mono { font-family: 'DM Mono', monospace; }

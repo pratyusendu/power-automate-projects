@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f8f5f0;
+  --surface: #ffffff;
+  --surface-2: #f2ede7;
+  --border: #e8e0d6;
+  --accent: #2d6a4f;
+  --accent-light: #d8f3dc;
+  --accent-2: #e76f51;
+  --text: #1a1a1a;
+  --muted: #6b7280;
+  --warning: #d97706;
+  --danger: #dc2626;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Lora', Georgia, serif;
+  min-height: 100vh;
+}
+
+.sans { font-family: 'DM Sans', system-ui, sans-serif; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 22px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  font-size: 0.88rem;
+  transition: all 0.2s;
+}
+.btn-primary:hover { filter: brightness(1.1); transform: translateY(-1px); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  font-size: 0.88rem;
+  transition: all 0.2s;
+}
+.btn-ghost:hover { background: var(--surface-2); color: var(--text); }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 0.4s ease forwards; }
+
+.step-dot {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.78rem;
+  font-family: 'DM Sans', sans-serif;
+  flex-shrink: 0;
+}
+.step-pending { background: #f2ede7; color: #6b7280; border: 2px solid #e8e0d6; }
+.step-active { background: #fff3cd; color: #d97706; border: 2px solid #f59e0b; }
+.step-done { background: #d8f3dc; color: #2d6a4f; border: 2px solid #2d6a4f; }
+.step-error { background: #fee2e2; color: #dc2626; border: 2px solid #dc2626; }

@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --bg: #0e1014;
+  --surface: #14171c;
+  --surface-2: #1c1f26;
+  --border: #252830;
+  --accent: #6ee7b7;
+  --text: #f1f5f9;
+  --muted: #64748b;
+  --danger: #f87171;
+  --warning: #fbbf24;
+  --success: #4ade80;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: 'Space Grotesk', system-ui, sans-serif; min-height: 100vh; }
+.mono { font-family: 'Space Mono', monospace; }
