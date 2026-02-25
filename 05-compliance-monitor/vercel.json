@@ -1,4 +1,6 @@
 {
+  "version": 2,
+  "framework": "nextjs",
   "crons": [
     {
       "path": "/api/run-compliance-check",
