@@ -4,8 +4,7 @@
   "crons": [
     {
       "path": "/api/run-compliance-check",
-      "schedule": "0 7 * * *",
-      "comment": "Run daily compliance check at 7am UTC"
+      "schedule": "0 7 * * *"
     }
   ]
 }
